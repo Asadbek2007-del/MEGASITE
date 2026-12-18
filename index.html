@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katta Veb-Sayt Shablon</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- Navigatsiya paneli -->
+    <header class="navbar">
+        <div class="logo">MEGA<span>SITE</span></div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="#home" data-key="nav_home">Bosh sahifa</a></li>
+                <li><a href="#about" data-key="nav_about">Biz haqimizda</a></li>
+                <li><a href="#catalog" data-key="nav_catalog">Katalog</a></li>
+                <li><a href="#reviews" data-key="nav_reviews">Fikrlar</a></li>
+                <li><a href="#faq" data-key="nav_faq">Savollar</a></li>
+                <li><a href="#contact" data-key="nav_contact">Aloqa</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button id="cart-btn" class="icon-btn">🛒 <span id="cart-count">0</span></button>
+            <button id="lang-toggle" class="lang-btn">RU</button>
+            <button id="theme-toggle" class="icon-btn">🌙</button>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+        </div>
+    </header>
+
+<!-- 1-BO'LIM: Asosiy banner (Hero) -->
+<section id="home" class="hero">
+    <!-- Suzuvchi yorug'lik pufakchalari -->
+    <div class="bubbles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Asosiy yozuvlar -->
+    <div class="hero-content reveal">
+        <h1><span id="typing-text"></span><span class="cursor">|</span></h1>
+        <p data-key="hero_desc">Biznesingizni yangi bosqichga olib chiqish uchun zamonaviy raqamli yechimlar.</p>
+        <a href="#catalog" class="btn" data-key="hero_btn">Boshlash</a>
+    </div>
+
+    <!-- Daryo to'lqinlari animatsiyasi -->
+    <div class="waves-container">
+        <svg class="waves" xmlns="http://w3.org" xmlns:xlink="http://w3.org"
+            viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+            <defs>
+                <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+            </defs>
+            <g class="parallax">
+                <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7)" />
+                <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
+                <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
+                <use xlink:href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+            </g>
+        </svg>
+    </div>
+</section>
+
+    <!-- 2-BO'LIM: Statistika va Natijalar -->
+    <section class="stats-section reveal">
+        <div class="container stats-grid">
+            <div class="stat-box">
+                <h3>500+</h3>
+                <p data-key="stat_1">Muvaffaqiyatli loyihalar</p>
+            </div>
+            <div class="stat-box">
+                <h3>120+</h3>
+                <p data-key="stat_2">Doimiy mijozlar</p>
+            </div>
+            <div class="stat-box">
+                <h3>8+</h3>
+                <p data-key="stat_3">Yillik tajriba</p>
+            </div>
+            <div class="stat-box">
+                <h3>24/7</h3>
+                <p data-key="stat_4">Texnik yordam</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-BO'LIM: Biz haqimizda -->
+    <section id="about" class="container reveal">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 style="text-align: left;" data-key="about_title">Nega aynan bizni tanlashadi?</h2>
+                <p data-key="about_desc">Biz nafaqat kod yozamiz, balki biznesingiz daromadini oshiradigan tizimlarni quramiz. Har bir loyiha zamonaviy xavfsizlik va tezlik standartlari asosida ishlab chiqiladi.</p>
+                <ul class="about-list">
+                    <li data-key="about_li1">✅ Individual yondashuv va noyob dizayn</li>
+                    <li data-key="about_li2">✅ Mobil qurilmalarga 100% moslashuvchanlik</li>
+                    <li data-key="about_li3">✅ Kafolatlangan texnik qo'llab-quvvatlash</li>
+                </ul>
+            </div>
+            <div class="about-img">
+                <img src="./img/qw.jpg" alt="Jamoa">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-BO'LIM: Katalog -->
+    <section id="catalog" class="container reveal">
+        <h2 data-key="cat_title">Mahsulotlar va Xizmatlar Katalogi</h2>
+        <div class="search-box">
+            <input type="text" id="searchInput" data-key-placeholder="search_ph" placeholder="Qidirish...">
+        </div>
+        <div class="grid" id="itemsGrid">
+            <!-- JS orqali yuklanadi -->
+        </div>
+    </section>
+    <!-- 5-BO'LIM: Qanday ishlaymiz (Bosqichlar) -->
+    <section class="steps-section reveal">
+        <div class="container">
+            <h2 data-key="steps_title">Ishlash jarayonimiz</h2>
+            <div class="grid">
+                <div class="step-card">
+                    <span class="step-num">01</span>
+                    <h3 data-key="step1_t">Tahlil va Reja</h3>
+                    <p data-key="step1_d">Loyihangiz maqsadlarini o'rganamiz va aniq reja tuzamiz.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">02</span>
+                    <h3 data-key="step2_t">Dizayn va Prototip</h3>
+                    <p data-key="step2_d">Foydalanuvchilar uchun qulay va zamonaviy ko'rinish yaratamiz.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">03</span>
+                    <h3 data-key="step3_t">Dasturlash va Ishga tushirish</h3>
+                    <p data-key="step3_d">Saytni to'liq kodlaymiz, sinovdan o'tkazamiz va topshiramiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-BO'LIM: Mijozlar fikri -->
+    <section id="reviews" class="container reveal">
+        <h2 data-key="rev_title">Mijozlarimiz fikri</h2>
+        <div class="grid">
+            <div class="card show">
+                <p data-key="rev1_text">"Ajoyib jamoa! Internet-do'konimizni belgilangan muddatdan oldin va juda sifatli topshirishdi."</p>
+                <h4 style="margin-top: 15px; color: var(--primary);">— Sardor Rahimov, CEO</h4>
+            </div>
+            <div class="card show">
+                <p data-key="rev2_text">"Mobil ilovamiz juda tez ishlayapti, mijozlarimiz soni ikki barobarga oshdi. Rahmat!"</p>
+                <h4 style="margin-top: 15px; color: var(--primary);">— Malika Karimova, Asoschi</h4>
+            </div>
+            <div class="card show">
+                <p data-key="rev3_text">"SEO xizmatidan so'ng saytimiz Google qidiruvida birinchi o'ringa chiqdi. Tavsiya qilaman."</p>
+                <h4 style="margin-top: 15px; color: var(--primary);">— Jamshid Aliyev, Direktor</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7-BO'LIM: Ko'p beriladigan savollar (FAQ) -->
+    <section id="faq" class="container reveal">
+        <h2 data-key="faq_title">Ko'p beriladigan savollar</h2>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary data-key="faq1_q">Sayt yaratish qancha vaqt oladi?</summary>
+                <p data-key="faq1_a">Loyiha murakkabligiga qarab o'rtacha 7 kundan 30 kungacha vaqt ketadi.</p>
+            </details>
+            <details class="faq-item">
+                <summary data-key="faq2_q">Sayt bitgandan keyin texnik yordam berasizlarmi?</summary>
+                <p data-key="faq2_a">Ha, barcha loyihalarimizga 6 oylik bepul texnik xizmat ko'rsatish kafolati beriladi.</p>
+            </details>
+            <details class="faq-item">
+                <summary data-key="faq3_q">To'lov usullari qanday?</summary>
+                <p data-key="faq3_a">Naqd, plastik karta (Payme, Click) yoki pul o'tkazish (korporativ hisob) orqali to'lash mumkin.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- 8-BO'LIM: Aloqa formasi -->
+    <section id="contact" class="contact-section reveal">
+        <div class="container">
+            <h2 data-key="cont_title">Biz bilan bog'laning</h2>
+            <form id="contactForm">
+                <input type="text" id="name" data-key-placeholder="name_ph" placeholder="Ismingiz" required>
+                <input type="email" id="email" data-key-placeholder="email_ph" placeholder="Elektron pochtangiz" required>
+                <textarea id="message" rows="5" data-key-placeholder="msg_ph" placeholder="Xabaringizni yozing..." required></textarea>
+                <button type="submit" class="btn" data-key="send_btn">Yuborish</button>
+            </form>
+            <p id="formStatus"></p>
+        </div>
+    </section>
+
+    <!-- MODAL OYNA -->
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-full-desc" style="margin: 15px 0;"></p>
+            <p id="modal-price" style="font-weight: bold; font-size: 1.2rem; color: var(--primary);"></p>
+            <button id="modal-add-btn" class="btn" data-key="add_to_cart">Savatga qo'shish</button>
+        </div>
+    </div>
+
+    <!-- SAVAT PANELI -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3 data-key="cart_title">Sizning savatingiz</h3>
+            <span class="close-btn" id="close-cart">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-footer">
+            <h4><span data-key="total_label">Jami</span>: $<span id="cart-total">0</span></h4>
+            <button id="checkout-btn" class="btn" style="width: 100%;" data-key="checkout_btn">Buyurtma berish</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer (Suv osti baliqlar va o'tlar animatsiyasi bilan) -->
+<footer class="ocean-footer">
+    <!-- Suv o'tlari -->
+    <div class="seaweeds">
+        <div class="seaweed"></div>
+        <div class="seaweed"></div>
+        <div class="seaweed"></div>
+        <div class="seaweed"></div>
+        <div class="seaweed"></div>
+        <div class="seaweed"></div>
+    </div>
+
+    <!-- Suzuvchi baliqlar -->
+    <div class="fish-container">
+        <div class="fish fish-1">🐟</div>
+        <div class="fish fish-2">🐠</div>
+        <div class="fish fish-3">🐡</div>
+        <div class="fish fish-4">🐟</div>
+    </div>
+
+    <!-- Footer matni -->
+    <div class="footer-content">
+        <p data-key="footer_text">&copy; 2026 MEGASITE. Barcha huquqlar himoyalangan.</p>
+    </div>
+</footer>
+
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
